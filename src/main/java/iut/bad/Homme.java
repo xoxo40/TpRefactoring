@@ -7,6 +7,10 @@ public class Homme extends Humain {
     }
 
     public void details(){
-        System.out.println("Nom: " + nom + " Prenom: " + " Age: " + age);
+        System.out.println(toString());
+    }
+
+    public String toString() {
+        return "Nom: " + nom + " Prenom: " + " Age: " + age;
     }
 }
