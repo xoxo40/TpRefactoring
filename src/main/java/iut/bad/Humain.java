@@ -1,6 +1,6 @@
 package iut.bad;
 
-public class Humain {
+public class Humain implements Consomation {
     String nom;
     String prenom;
     int age;
@@ -20,10 +20,12 @@ public class Humain {
     }
 
 
+    @Override
     public void manger(){
         System.out.println(prenom + " mange.");
     }
 
+    @Override
     public void boire(){
         System.out.println(prenom + " boit.");
     }
