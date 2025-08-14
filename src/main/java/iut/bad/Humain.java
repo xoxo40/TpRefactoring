@@ -35,7 +35,11 @@ public class Humain implements Consomation {
     }
 
     public void ami(Humain h){
-        ami(h);
+        ami(h, 100); // Valeur par defaut 100
+    }
+
+    public void ami(Humain h, int dureeJours){
+        // Logic metier
     }
 
 
