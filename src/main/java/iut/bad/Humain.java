@@ -1,9 +1,13 @@
 package iut.bad;
 
+import java.util.ArrayList;
+import java.util.List;
+
 public class Humain implements Consomation {
     String nom;
     String prenom;
     int age;
+    List<Humain> amis = new ArrayList<>();
 
     public Humain(String nom, String prenom, int age) {
         this.nom = nom;
@@ -29,4 +33,10 @@ public class Humain implements Consomation {
     public void boire(){
         System.out.println(prenom + " boit.");
     }
+
+    public void ami(Humain h){
+        ami(h);
+    }
+
+
 }
